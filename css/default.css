@@ -10284,7 +10284,7 @@ body > .section {
   }
 }
 body {
-  background-image: url("/image/background.png");
+  background-image: url("/image/background.webp");
   background-attachment: fixed;
 }
 .content table thead th {
@@ -10294,8 +10294,15 @@ body {
 .content table tr:nth-child(2n+1) {
   background: #252525;
 }
+.content > p > a > img {
+  display: block;
+  margin: 5px auto;
+}
 .content > p {
-  text-align: center;
+  text-indent: 2em;
+}
+.title.is-3 {
+  font-size: 1.5rem;
 }
 .ml-0,
 .mx-0 {
